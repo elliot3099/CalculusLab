@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calculuslab"
+version = "0.1.0"
+description = "Manim visualizations of calculus proofs and ideas"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "CalculusLab contributors" }]
+dependencies = ["manim>=0.18,<1.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

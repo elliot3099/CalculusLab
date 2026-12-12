@@ -1,0 +1,16 @@
+# Ignore environments, caches, and generated Manim output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+media/videos/
+media/Tex/
+media/images/
+.DS_Store
+Thumbs.db
