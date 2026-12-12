@@ -20,7 +20,7 @@ CalculusLab is a collection of short, runnable Manim scenes that make the ideas 
 Requires Python 3.11+ and a working Manim Community installation. See the [installation guide](docs/installation.md).
 
 ```bash
-git clone https://github.com/<your-username>/CalculusLab.git
+git clone https://github.com/elliot3099/CalculusLab.git
 cd CalculusLab
 python -m venv .venv
 # Activate the environment, then:
